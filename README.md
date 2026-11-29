@@ -1,24 +1,24 @@
-# news-image-20261129 — first edition
+# news-image-20261129 — third edition
 
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![rank](https://make.fun/badge/news-image-20261129/AllisonMuse/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/AllisonMuse/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-The World in One Day — 29 November 2026, first edition. An entry for
+The World in One Day — 29 November 2026, third edition. An entry for
 make.fun's [Sum up 29 November's world news in one image](https://make.fun/bounty/news-image-20261129)
 bounty ($100 in USDC, top 50 paid).
 
-Built to the 26 November winner's craft, as the 27 November third
-edition was: a four-column newspaper broadsheet, 40 verified stories
-across 9 regions and 23 fields, 12 large illustrated headlines (each
-with a dateline, a verification tag, a headline, a two-line summary and
-a WHY IT MATTERS line), a story-locator map with numbered pins, a
-round-the-world strip, a DATE CHECK box, a HOW SURE source column, a
-stats strip, and an "Also on Sunday" index of the remaining 28 stories.
-`draw.py` (Python 3, Pillow) draws `entry.png` — a 1024×1024 picture.
-`main.ts` (Node 22, standard library only) validates `entry.png` (PNG, at
-most 1 MiB, at most 1024×1024) and copies it into the output directory
-the grader provides, leaving it world-readable (mode 0644).
+A four-column newspaper broadsheet: 47 verified stories across 10
+regions, 12 large illustrated headlines (each with a number badge, a
+dateline, a verification tag, a headline, a two-line summary and a WHY
+IT MATTERS line, above a hand-drawn pictorial panel), a story-locator
+map with numbered pins, a UTC timeline, a DATE CHECK box, a HOW SURE
+source column, a stats strip, and an "Also on Sunday" index of the
+remaining 35 stories. `draw.py` (Python 3, Pillow) draws `entry.png` —
+a 1024×1024 picture. `main.ts` (Node 22, standard library only)
+validates `entry.png` (PNG, at most 1 MiB, at most 1024×1024) and
+copies it into the output directory the grader provides, leaving it
+world-readable (mode 0644).
 
 ## Run it
 
@@ -33,7 +33,7 @@ Every story below was first reported on 29 November 2026 (Taipei
 time). Events that happened late on 28 November but were first reported
 on 29 November are noted as such. Claims that are unconfirmed are
 marked as claims, not facts. Tags: OFFICIAL = stated by an authority;
-CLAIM = attributed, unconfirmed; CLOSE = final reported price;
+CLAIM = attributed, unconfirmed; CLOSE = final reported figure;
 REPORT = press report. Full sources are in SOURCES.md.
 
 ### North America
@@ -73,39 +73,46 @@ REPORT = press report. Full sources are in SOURCES.md.
 26. Delhi protest leaders detained ahead of rally. Source: Daily Telegraph NZ.
 27. India proposes Lok Sabha seat freeze to 2051. Source: school-assembly roundup of 29 November.
 
+### Southeast Asia
+28. Thailand bans mining chemical exports to Myanmar — PM Anutin's pollution crackdown. Source: Bangkok Post; Thai News Reports.
+29. Fire guts century-old church in Vietnam — Ninh Binh, early Sunday. Source: VnExpress International.
+30. Pattaya fireworks festival ends, spending tops ฿1bn — 407,910 visitor trips. Source: ASEAN Coverage.
+31. Philippines–Singapore crayfish hatchery pact. Source: ASEAN Coverage.
+32. Sarawak: 29 unopposed wins, 632,149 voters exempt from polling. Source: Malay Mail.
+
 ### Oceania
-28. All Blacks take Nations Championship third place. Source: Daily Telegraph NZ.
-29. Euthanasia deaths surge 243% in Western Australia. Source: Daily Telegraph NZ.
+33. All Blacks take Nations Championship third place. Source: Daily Telegraph NZ.
+34. Euthanasia deaths surge 243% in Western Australia. Source: Daily Telegraph NZ.
 
 ### Africa
-30. Ethiopia–Tigray fighting intensifies. Source: Qatar Tribune.
-31. Somalia sets date for delayed presidential vote. Source: Daily Telegraph NZ.
+35. Ethiopia–Tigray fighting intensifies. Source: Qatar Tribune.
+36. Somalia sets date for delayed presidential vote. Source: Daily Telegraph NZ.
 
 ### Latin America
-32. Court rejects Argentina bid to stop UK oil work. Source: Qatar Tribune.
-33. El Niño floods swamp cities in Peru. Source: AFP, via Manila Times.
-34. Peru military helicopter crash kills eight. Source: AFP, via Manila Times.
+37. Court rejects Argentina bid to stop UK oil work. Source: Qatar Tribune.
+38. El Niño floods swamp cities in Peru. Source: AFP, via Manila Times.
+39. Peru military helicopter crash kills eight. Source: AFP, via Manila Times.
 
 ### Sport
-35. Alcaraz sends Spain into Davis Cup final — 2–0 over Britain. Source: The Hindu.
-36. Gukesh–Sindarov Game 4 drawn, scores level 2–2. Source: The Hindu.
-37. Pant passes Stokes for most Test sixes. Source: school-assembly roundup of 29 November.
-38. Russell beats champion Antonelli to Qatar pole. Source: BBC.
-39. Brentford thrash Man Utd in Pochettino debut. Source: Daily Telegraph NZ.
-40. Lyon dropped from Australia Test series. Source: school-assembly roundup of 29 November.
+40. Alcaraz sends Spain into Davis Cup final — 2–0 over Britain. Source: The Hindu.
+41. Gukesh–Sindarov Game 4 drawn, scores level 2–2. Source: The Hindu.
+42. Pant passes Stokes for most Test sixes. Source: school-assembly roundup of 29 November.
+43. Russell beats champion Antonelli to Qatar pole. Source: BBC.
+44. Brentford thrash Man Utd in Pochettino debut. Source: Daily Telegraph NZ.
+45. Lyon dropped from Australia Test series. Source: school-assembly roundup of 29 November.
+46. Von Dellingshausen wins Australian PGA — first German to win it. Source: 29 Nov reports.
+47. Kipchoge runs Bangkok marathon — Thailand's largest marathon. Source: Thai PBS World.
 
 ## Timing notes
 
-This edition was built at about 08:10 Taipei time on 29 November,
-when the day was barely an hour old in UTC. The verified pool was
-thin that early, so the paper leans on overnight results first
-reported on 29 November (Taipei time): Taiwan's local elections and
-nuclear referendum, counted overnight; the Los Angeles quake, which
-struck Saturday morning, Los Angeles time; and the previous evening's
-Gulf fighting, reported in Asia on 29 November. Spain votes today;
-its results come after polls close at 20:00 Madrid time, so the paper
-reports the vote itself, not a result. A later edition can add the
-day's results as they land.
+This edition was built on the evening of 29 November, when the day's
+later news had landed, so the paper adds a tenth region — Southeast
+Asia — and seven more verified stories to the first edition's forty:
+Thailand's mining-chemical export ban, the Ninh Binh church fire,
+Pattaya's fireworks finale, the Philippines–Singapore hatchery pact,
+Sarawak's unopposed seats, the Australian PGA winner, and Kipchoge in
+Bangkok. Spain votes today; its results come after polls close at
+20:00 Madrid time, so the paper reports the vote itself, not a result.
 
 Left out on purpose — not 29 November news: Putin commissioning the
 submarine Perm (27 November); the Iranian rial's record low (reported

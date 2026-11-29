@@ -1,20 +1,19 @@
-# SOURCES — The World in One Day, Sunday 29 November 2026
+# SOURCES — The World in One Day, Sunday 29 November 2026 (third edition)
 
 Every story in `entry.png` was first reported on 29 November 2026
 (Taipei time) unless a note says otherwise. Tags: OFFICIAL = stated by
-an authority; CLAIM = attributed, unconfirmed; REPORT = press report.
-No story was invented; where a detail was uncertain the story was
-dropped or the tag was downgraded to CLAIM.
+an authority; CLAIM = attributed, unconfirmed; CLOSE = final reported
+figure; REPORT = press report. No story was invented; where a detail
+was uncertain the story was dropped or the tag was downgraded to CLAIM.
 
-## The 40 stories
+## The 47 stories
 
 ### North America
 1. **Quake rattles Los Angeles** — REPORT. AFP, "Earthquake, multiple
    aftershocks rattle Los Angeles", Manila Times world page, 29 Nov 2026
-   (https://www.manilatimes.net/world). The quake (M5.0, off Manhattan
-   Beach) struck Saturday morning, Los Angeles time; it was first
-   reported in Asia on 29 Nov. Also covered by The Guardian and India
-   Today on 29 Nov.
+   (https://www.manilatimes.net/world). M5.0 off Manhattan Beach; struck
+   Saturday morning, Los Angeles time; first reported in Asia on 29 Nov.
+   Also covered by The Guardian and India Today on 29 Nov.
 2. **Macy's parade gets a second chance** — REPORT. Manila Times world
    page, 29 Nov 2026 (https://www.manilatimes.net/world). The 100th
    Thanksgiving parade was postponed by the storm and restaged Sunday.
@@ -77,8 +76,8 @@ dropped or the tag was downgraded to CLAIM.
     Moscow's claim, reported by AFP.
 16. **Drone fire hits St Petersburg oil terminal** — REPORT. Daily
     Telegraph NZ, world edition, Sunday 29 Nov 2026.
-17. **Putin meets Trump envoy in St Petersburg** — REPORT. Daily Telegraph
-    NZ, world edition, Sunday 29 Nov 2026.
+17. **Putin meets Trump envoy in St Petersburg** — REPORT. Daily
+    Telegraph NZ, world edition, Sunday 29 Nov 2026.
 18. **Protesters clash with police in Milan** — REPORT. Daily Telegraph
     NZ, world edition, Sunday 29 Nov 2026.
 
@@ -117,49 +116,85 @@ dropped or the tag was downgraded to CLAIM.
     (https://srihayavadhana.com/newsmriti/school-assembly/): "Centre
     proposes freeze on Lok Sabha seat proportions for States until 2051".
 
+### Southeast Asia
+28. **Thailand bans mining chemical exports to Myanmar** — REPORT. Bangkok
+    Post, 29 Nov 2026 ("Govt plans chemical export ban over pollution"):
+    Thailand plans to ban exports of ore-smelting chemicals and has halted
+    farm-produce buys linked to crop burning to curb transboundary
+    pollution, Prime Minister Anutin Charnvirakul says. Also in Thai News
+    Reports, "Thailand News Summary, Sunday 29 November 2026"
+    (https://www.thainewsreports.com/daily), published 06:00 on 29 Nov.
+29. **Fire guts century-old church in Vietnam** — REPORT. VnExpress
+    International, 29 Nov 2026: a fire swept through a century-old
+    Catholic church in northern Vietnam's Ninh Binh Province early
+    Sunday, bringing down hundreds of square metres of its tiled roof.
+30. **Pattaya fireworks festival ends, spending tops ฿1bn** — REPORT.
+    ASEAN Coverage, 29 Nov 2026, 3:32 pm: the Pattaya fireworks festival
+    ends with a spending forecast above ฿1 billion; 407,910 visitor
+    trips recorded (https://aseancoverage.com/).
+31. **Philippines–Singapore crayfish hatchery pact** — REPORT. ASEAN
+    Coverage, 29 Nov 2026, 4:14 pm: the Philippines signs a Singapore
+    partnership to develop a crayfish hatchery; Singapore Crawfish will
+    supply expertise and training, BFAR provides the site and facilities
+    (https://aseancoverage.com/).
+32. **Sarawak: 29 unopposed wins, 632,149 voters exempt** — REPORT. Malay
+    Mail, 29 Nov 2026: the Election Commission says 632,149 registered
+    voters in 29 Sarawak state constituencies need not turn out on
+    December 12 for the 13th Sarawak State Election, the seats won
+    unopposed by Gabungan Parti Sarawak candidates.
+
 ### Oceania
-28. **All Blacks take Nations Championship third place** — REPORT. Daily
+33. **All Blacks take Nations Championship third place** — REPORT. Daily
     Telegraph NZ, world edition, Sunday 29 Nov 2026.
-29. **Euthanasia deaths surge 243% in Western Australia** — REPORT. Daily
+34. **Euthanasia deaths surge 243% in Western Australia** — REPORT. Daily
     Telegraph NZ, world edition, Sunday 29 Nov 2026.
 
 ### Africa
-30. **Ethiopia–Tigray fighting intensifies** — REPORT. Qatar Tribune
+35. **Ethiopia–Tigray fighting intensifies** — REPORT. Qatar Tribune
     world page, 29 Nov 2026 (https://www.qatar-tribune.com/world).
-31. **Somalia sets date for delayed presidential vote** — REPORT. Daily
+36. **Somalia sets date for delayed presidential vote** — REPORT. Daily
     Telegraph NZ, world edition, Sunday 29 Nov 2026.
 
 ### Latin America
-32. **Court rejects Argentina bid to stop UK oil work** — REPORT. Qatar
+37. **Court rejects Argentina bid to stop UK oil work** — REPORT. Qatar
     Tribune world page, 29 Nov 2026 (https://www.qatar-tribune.com/world).
-33. **El Niño floods swamp cities in Peru** — REPORT. AFP, "El
+38. **El Niño floods swamp cities in Peru** — REPORT. AFP, "El
     Niño-linked flooding swamps cities in Peru", Manila Times, 29 Nov 2026
     (https://www.manilatimes.net/world).
-34. **Peru military helicopter crash kills eight** — REPORT. AFP, "Eight
+39. **Peru military helicopter crash kills eight** — REPORT. AFP, "Eight
     killed in Peru military helicopter crash", Manila Times, 29 Nov 2026
     (https://www.manilatimes.net/world).
 
 ### Sport
-35. **Alcaraz sends Spain into Davis Cup final** — REPORT. The Hindu, 29
+40. **Alcaraz sends Spain into Davis Cup final** — REPORT. The Hindu, 29
     Nov 2026 02:42 IST (listed in the 29 Nov headlines roundup at
     https://srihayavadhana.com/newsmriti/headlines/29-november-2026/):
     "Davis Cup: Alcaraz powers Spain through to the final after 2-0 win
     against Britain".
-36. **Gukesh–Sindarov Game 4 drawn, scores level** — REPORT. The Hindu /
+41. **Gukesh–Sindarov Game 4 drawn, scores level** — REPORT. The Hindu /
     Chess, 29 Nov 2026 (same roundup): "Sindarov Holds Draw In Game 4 As
     Gukesh Again Springs Early Surprise"; "Fourth successive draw leaves
     scores level at 2-2".
-37. **Pant passes Stokes for most Test sixes** — REPORT. 29 Nov
+42. **Pant passes Stokes for most Test sixes** — REPORT. 29 Nov
     school-assembly roundup: "Rishabh Pant overtakes Stokes to become the
     highest six-hitter in WTC history".
-38. **Russell beats champion Antonelli to Qatar pole** — REPORT. BBC, 29
+43. **Russell beats champion Antonelli to Qatar pole** — REPORT. BBC, 29
     Nov 2026 00:48 (listed in the 29 Nov headlines roundup).
-39. **Brentford thrash Man Utd in Pochettino debut** — REPORT. Daily
+44. **Brentford thrash Man Utd in Pochettino debut** — REPORT. Daily
     Telegraph NZ, world edition, Sunday 29 Nov 2026.
-40. **Lyon dropped from Australia Test series** — REPORT. 29 Nov
+45. **Lyon dropped from Australia Test series** — REPORT. 29 Nov
     school-assembly roundup: "Nathan Lyon's 13-year reign as Australia's
     top-choice spinner ends, dropped from four-test series against New
     Zealand".
+46. **Von Dellingshausen wins Australian PGA** — REPORT. 29 Nov 2026:
+    Nicolai von Dellingshausen fended off late rallies by Nicolai Hojgaard
+    and Kiradech Aphibarnrat to become the first German to win the
+    Australian PGA Championship on Sunday, clinching his second title on
+    the DP World Tour at the 2027 season opener in Sydney.
+47. **Kipchoge runs Bangkok marathon** — REPORT. Thai PBS World, 29 Nov
+    2026: Thailand's largest marathon, held in Bangkok on 29 November
+    2026, with thousands of runners at the start near the Grand Palace
+    and across the Rama VIII bridge; Eliud Kipchoge among the elite field.
 
 ## DATE CHECK — deliberately left out (not 29 November news)
 
@@ -186,6 +221,9 @@ dropped or the tag was downgraded to CLAIM.
 - **Houthi strike on Riyadh airport "kills 12"** — a Daily Telegraph NZ
   headline that conflicts with Al Jazeera's account (coalition says the
   missiles were intercepted); unverifiable, so not used.
+- **CPTPP opens membership talks with Indonesia, Philippines, UAE** —
+  announced 28 Nov by Vietnam's deputy trade minister, not 29 Nov;
+  dropped on date discipline.
 - **"Teen gunman kills four at US elementary school", "new blaze at EU
   Starlink facility", "British troops training to 'recapture' Falklands"**
   — single low-grade aggregator mentions with no corroboration; dropped.
