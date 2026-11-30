@@ -1,9 +1,9 @@
-// main.ts — entrypoint for the news-image-20261129 v3 entry.
+// main.ts — entrypoint for the news-image-20261129 v4 entry.
 //
-// Validates entry.png (PNG magic, IHDR dimensions at most 1024x1024,
-// file size at most 1 MiB) and copies it into the output directory the
-// grader provides (MAKEFUN_OUTPUT_DIR), leaving it world-readable
-// (mode 0644). Node 22 standard library only; no dependencies.
+// Validates entry.png (a PNG of at most 1024x1024 pixels and at most
+// 1 MiB) and copies it into the output directory the grader provides,
+// leaving it world-readable (mode 0644). Node 22 standard library
+// only; no third-party dependencies.
 
 import { copyFileSync, mkdirSync, readFileSync, statSync, chmodSync } from "node:fs";
 import { join } from "node:path";
@@ -14,29 +14,24 @@ if (!OUT) {
   process.exit(1);
 }
 
-const SRC = new URL("./entry.png", import.meta.url).pathname;
+const SRC = join(import.meta.dirname, "entry.png");
 const buf = readFileSync(SRC);
 
-if (buf.length > 1024 * 1024) {
-  console.error(`entry.png is ${buf.length} bytes, over the 1 MiB cap`);
-  process.exit(1);
-}
-
-const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
-if (!buf.subarray(0, 8).equals(PNG_MAGIC)) {
+// PNG magic bytes.
+if (buf[0] !== 0x89 || buf[1] !== 0x50 || buf[2] !== 0x4e || buf[3] !== 0x47) {
   console.error("entry.png is not a PNG file");
   process.exit(1);
 }
-
-if (buf.toString("ascii", 12, 16) !== "IHDR") {
-  console.error("entry.png has no IHDR chunk");
-  process.exit(1);
-}
-
+// IHDR: width and height are big-endian uint32 at offsets 16 and 20.
 const width = buf.readUInt32BE(16);
 const height = buf.readUInt32BE(20);
 if (width > 1024 || height > 1024) {
-  console.error(`entry.png is ${width}x${height}, over the 1024x1024 cap`);
+  console.error(`entry.png is ${width}x${height}, over the 1024x1024 limit`);
+  process.exit(1);
+}
+const size = statSync(SRC).size;
+if (size > 1024 * 1024) {
+  console.error(`entry.png is ${size} bytes, over the 1 MiB limit`);
   process.exit(1);
 }
 
@@ -44,4 +39,4 @@ mkdirSync(OUT, { recursive: true });
 const dest = join(OUT, "entry.png");
 copyFileSync(SRC, dest);
 chmodSync(dest, 0o644);
-console.log(`wrote ${dest} (${width}x${height}, ${buf.length} bytes)`);
+console.log(`copied entry.png (${width}x${height}, ${size} bytes) to ${dest}`);
